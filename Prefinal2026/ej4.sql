@@ -1,0 +1,2 @@
+--a) Falla ya que la baja de Satelite a Mision es Restrict
+--b) Procede ya que la modificacion es Cascade

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/FinalAbril2026/ejercicio1.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalAbril2026/ejercicio2.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalAbril2026/ejercicio3.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalAbril2026/tablasAbril2026.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalAgosto2025/Ejercicio1.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalAgosto2025/Ejercicio2.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalAgosto2025/Ejercicio3.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2024/ejerc1Dic2024.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2024/ejerc2Dic2024.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2024/ejerc3Dic2024.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2024/ejerc4Dic2024.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2024/ejerc5Dic2024.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2025/creacion_tablas.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2025/ejerc2Dic2025.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2025/ejerc3Dic2025.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalDiciembre2025/ejerc4Dic2025.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2024/creaciontabla.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2024/ejerc1Feb2024.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2024/ejerc2Feb2024.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2024/ejerc3Feb2024.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2024/ejerc4Feb2024.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2024/ejerc5Feb2024.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2026/ejerc1.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2026/ejerc2.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2026/ejerc3.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2026/ejerc4.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2026/ejerc5.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalFebrero2026/tablas.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalGemini1/ej1.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalGemini1/ejFuncVentana.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalGemini1/ejRestricciones.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalGemini1/ejVistas.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalGemini1/tablas.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalSeptiembre2025/Ejercicio1.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalSeptiembre2025/Ejercicio2.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalSeptiembre2025/Ejercicio3.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalSeptiembre2025/Ejercicio4.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/FinalSeptiembre2025/Ejercicio5.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/Prefinal2026/ej1.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/Prefinal2026/ej2.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/Prefinal2026/ej3.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/Prefinal2026/ej4.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/Prefinal2026/ej5.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP4/parte2.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP5/parte1.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP5/parte2.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP6/parte1.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP6/parte2.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP7/vistas.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP8/optimizacion.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP8/seguridad.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/TP9/sqlAvanzado.sql" dialect="GenericSQL" />
+  </component>
+</project>
